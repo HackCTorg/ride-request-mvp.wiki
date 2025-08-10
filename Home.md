@@ -10,7 +10,7 @@ As you can see, the ride start (1) is at the transportation provider motor pool.
 
 ### RRM Web Application Pages / Screens
 
-Many screens are not provided as wireframes as they only need to be framework / ORM generated CRUD pages (Create, Read, Update, Delete). The list of these screens by function, as related to the tables in the data model, is below:
+Multiple screens are not provided as wireframes as they only need to be framework / ORM generated CRUD pages (Create, Read, Update, Delete). The list of these screens by function, as related to the tables in the data model, is below:
 
 * Add/Edit Service User Roles
 * Add/Edit Organizations
