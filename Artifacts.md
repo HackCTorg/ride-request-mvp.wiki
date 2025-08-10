@@ -8,7 +8,7 @@
 > * [Driver path PNG](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Driver-Path-Map.png)
 > * [Hi level application flow PDF](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Ride-Request-Hi-Level-Flow.pdf)
 > * [Hi level application flow PNG](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Ride-Request-Hi-Level-Flow.png)
-### * [MVP-2025-Data-Model]
+### * MVP-2025-Data-Model
 > * [Data model PDF](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Full-Data-Model.pdf)
 > * [Data model PNG](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Full-Data-Model.png)
 ### * MVP-2025-Wireframes
