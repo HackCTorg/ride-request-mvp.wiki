@@ -12,6 +12,6 @@
 > * [Data model PDF](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Full-Data-Model.pdf)
 > * [Data model PNG](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Full-Data-Model.png)
 ### * MVP-2025-Wireframes
-> * A
-> * B
-> * C
+> * [Service User Forms Flow](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Wireframe-Service-User-Forms-Flow.pdf)
+> * [Ride Request Flow](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Wireframe-Ride-Request-Flow.pdf)
+> * [Full Service Provider Flow](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Wireframe-Full-Service-Provider-Flow.pdf)
