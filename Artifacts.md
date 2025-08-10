@@ -1,6 +1,6 @@
 * MVP-2025-Personas
-** R
-** B C
+> * R
+> * B C
 * MVP-2025-Maps-Diagrams
 ** [Communities diagram PNG](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Communities-Diagram.png)
 ** [Communities diagram PNG](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Communities-Diagram.png)
