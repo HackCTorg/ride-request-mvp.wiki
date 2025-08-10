@@ -2,7 +2,7 @@
 
 The most complex web app pages are defined as process wireframes, and some screen use a common "autocomplete" component which allows for a text search for a particular record in a table and displays a list of results that the user can select a record from. There is similar functionality with adding relationships between service users, however the dialog box for service user relationships will also need to include permissions settings such as whether they receive copies of rider notifications and whether they have the ability to reply to SMS on behalf of the rider (see "Service User Relationships" in the data model).
 
-### Service User Flow
+### [Service User Flow](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Wireframe-Service-User-Forms-Flow.pdf)
 
 This flow follows the high level process of an EASTCONN staffer receiving a phone call from a service user and entering in all the necessary information about that user including relationships to other service users and permissions needed.
 
@@ -10,7 +10,7 @@ This flow follows the high level process of an EASTCONN staffer receiving a phon
 
 This flow follows the high level process of an EASTCONN staffer receiving a phone call from a service user and creating a ride request for them in the system.
 
-### [Service Provider (Ride Management) Flow](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Wireframe-Service-User-Forms-Flow.pdf)
+### [Service Provider (Ride Management) Flow](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Wireframe-Full-Service-Provider-Flow.pdf)
 
 This is the most complex of all flows as it follows the full journey of fulfilling a ride request. The Dispatcher user has a dashboard, can assign driver and vehicle to the ride request, and can monitor ride status as the ride progresses. A middleware component called the "DispatchBot" handles scheduled and responsive automated notifications sent via SMS and uses also some hardcoded timing logic to prompt for confirmations from users.
 
