@@ -1,5 +1,7 @@
 ## Welcome to the ride-request-mvp wiki!
 
+### Common concepts
+
 We'll refer to the overall system being created as the "Ride Request MVP" or RRM. The [data model](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Full-Data-Model.pdf) for the RRM is our primary guide, as it reflects the entity relationships and the process of entering a ride request, allocating resources for the ride, and monitoring status while fulfilling the ride request. The communities of stakeholders and the intersecting user groups they belong to are defined in the [communities diagram](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Communities-Diagram.png).
 
 In order to have a common language framework about rides in general, we created the "diagram of a ride" below. It primarily assumes the perspective of the transportation provider and driver.
