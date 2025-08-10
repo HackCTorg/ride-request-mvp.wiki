@@ -1,3 +1,5 @@
+### Explanation Of Wireframes
+
 The most complex web app pages are defined as process wireframes, and some screen use a common "autocomplete" component which allows for a text search for a particular record in a table and displays a list of results that the user can select a record from. There is similar functionality with adding relationships between service users, however the dialog box for service user relationships will also need to include permissions settings such as whether they receive copies of rider notifications and whether they have the ability to reply to SMS on behalf of the rider (see "Service User Relationships" in the data model).
 
 A selection of screens are not provided as wireframes as they only need to be framework / ORM generated CRUD pages (Create, Read, Update, Delete). The list of these screens, named by function and by how they relate to tables in the data model, is below:
