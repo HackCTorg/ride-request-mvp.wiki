@@ -1,6 +1,6 @@
 ## Explanation Of Wireframes
 
-The most complex web app pages are defined as process wireframes, and some screen use a common "autocomplete" component which allows for a text search for a particular record in a table and displays a list of results that the user can select a record from. There is similar functionality with adding relationships between service users, however the dialog box for service user relationships will also need to include permissions settings such as whether they receive copies of rider notifications and whether they have the ability to reply to SMS on behalf of the rider (see "Service User Relationships" in the data model).
+The most complex web app pages are defined as process wireframes, and some screens use a common "autocomplete" component which allows for a text search for a particular record in a table and displays a list of results that the user can select a record from. There is similar functionality with adding relationships between service users, however the dialog box for service user relationships will also need to include permissions settings such as whether they receive copies of rider notifications and whether they have the ability to reply to SMS on behalf of the rider (see "Service User Relationships" in the data model).
 
 ### [Service User Flow](https://github.com/HackCTorg/ride-request-mvp/blob/main/artifacts/EASTCONN-MVP-2025-Wireframe-Service-User-Forms-Flow.pdf)
 
